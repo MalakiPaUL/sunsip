@@ -1,0 +1,16 @@
+{
+  "name": "sunsip",
+  "version": "1.0.0",
+  "description": "FrostBean cold brew storefront (single-page demo)",
+  "private": true,
+  "scripts": {
+    "lint": "eslint tests/",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-plugin-html": "^7.1.0",
+    "jsdom": "^24.1.0",
+    "vitest": "^2.0.0"
+  }
+}
